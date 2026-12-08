@@ -17,6 +17,8 @@ Acesse a pasta `notebooks/` e execute, em ordem:
 1. `ons_preparing.ipynb`: Preparação dos dados da ONS.
 2. `inmet_preparing.ipynb`: Preparação dos dados do INMET.
 3. `integrating.ipynb`: Contrução do dataset final integrando os dados preparados da ONS e do INMET.
+4. `queries.ipynb`: Consultas SQL sobre os dados integrados.
+5. `modeling.ipynb`: Realiza a etapa de modelagem e predição sobre os dados.
 
 ## Decisões de Projeto
 
